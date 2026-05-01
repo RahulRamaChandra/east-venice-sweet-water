@@ -1,6 +1,28 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
 html {
   scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', Inter, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Subtle radial backdrop used in hero/CTA sections */
+.bg-water-mesh {
+  background-image:
+    radial-gradient(at 20% 0%, rgba(34, 211, 238, 0.18) 0px, transparent 50%),
+    radial-gradient(at 80% 0%, rgba(59, 130, 246, 0.18) 0px, transparent 50%),
+    radial-gradient(at 0% 100%, rgba(16, 185, 129, 0.12) 0px, transparent 50%);
+}
+
+/* Decorative dot grid */
+.bg-dot-grid {
+  background-image: radial-gradient(rgba(8, 145, 178, 0.18) 1px, transparent 1px);
+  background-size: 20px 20px;
 }
